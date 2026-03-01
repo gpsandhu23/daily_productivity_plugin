@@ -1,0 +1,8 @@
+{
+  "name": "daily-productivity",
+  "version": "1.0.0",
+  "description": "Cross-tool daily workflow rituals — morning briefings, email triage, Slack catch-up, calendar management, and end-of-day reviews. Aggregates Gmail, Slack, Google Calendar, and issue trackers into a cohesive daily rhythm. Complements the productivity plugin (task/memory management) and the Slack plugin (channel-centric operations).",
+  "author": {
+    "name": "Anthropic"
+  }
+}
